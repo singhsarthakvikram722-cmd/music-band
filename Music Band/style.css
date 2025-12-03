@@ -1,0 +1,273 @@
+/* General Styling */
+body {
+    font-family: 'Verdana', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Dark background */
+    color: #f0f0f0; /* Light text */
+    line-height: 1.6;
+}
+
+h1 {
+    font-family: 'Impact', sans-serif;
+    letter-spacing: 2px;
+}
+
+h2, h3, h4 {
+    color: #ff00ff; /* Bright Magenta Accent */
+    text-align: center;
+}
+
+a {
+    color: #4dd0e1; /* Cyan for links */
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff00ff;
+    text-decoration: underline;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #1f1f1f;
+    padding: 15px 40px;
+    border-bottom: 3px solid #ff00ff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul a {
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav ul a:hover {
+    color: #ff00ff;
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://placehold.co/1200x400/4d004d/ffffff/text=LIVE+BAND+CONCERT') center/cover no-repeat;
+    color: white;
+    border-bottom: 1px solid #ff00ff;
+}
+
+.hero-section h2 {
+    color: white;
+    font-size: 2.8em;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #ff00ff; 
+    color: #121212;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #cc00cc;
+}
+
+/* Main Content Layout */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #333;
+    margin: 30px 0;
+}
+
+/* Music Player */
+.music-player {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #1f1f1f;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+}
+
+.music-player audio {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.custom-controls button {
+    background-color: #ff00ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#player-status {
+    margin-top: 10px;
+    color: #4dd0e1;
+}
+
+/* Tour Dates Table */
+.tour-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #1f1f1f;
+    color: white;
+}
+
+.tour-table th, .tour-table td {
+    border: 1px solid #333;
+    padding: 15px;
+}
+
+.tour-table thead {
+    background-color: #ff00ff;
+    color: #121212;
+}
+
+.tour-table tr:nth-child(even) {
+    background-color: #2a2a2a;
+}
+
+.ticket-link {
+    background-color: #ffc300;
+    color: #121212;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 3px solid #4d004d; /* Dark Purple Border */
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+.video-thumbnail {
+    position: relative;
+    display: block;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    pointer-events: none; /* Allows click to pass to the anchor tag */
+}
+
+/* Merchandise Store */
+.merch-items {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.merch-card {
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(255, 0, 255, 0.2);
+}
+
+.merch-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.merch-price {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #ffc300;
+    margin: 10px 0;
+}
+
+.add-to-cart-button {
+    background-color: #4dd0e1;
+    color: #121212;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.feedback-message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #00ff00; /* Green for cart success */
+}
+
+/* Footer Styling */
+footer {
+    background-color: #1f1f1f;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+    border-top: 1px solid #333;
+}

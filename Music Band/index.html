@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhythm Ragers - Official Website | Indian Rock/Fusion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Bloodywood</h1>
+            <ul>
+                <li><a href="#music">Music</a></li>
+                <li><a href="#tour">Tour Dates</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#merch">Store</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hero" class="hero-section">
+            <h2>The Voice of the Next Generation of Indian Fusion.</h2>
+            <p>New Album "Echoes of the City" OUT NOW!</p>
+            <a href="#music" class="cta-button">Listen Now</a>
+        </section>
+
+        <hr>
+
+        <section id="music">
+            <h2>Listen To Our Latest Single: "Chaos Theory"</h2>
+            <div class="music-player">
+                <audio id="band-audio" controls>
+                    <source src="dummy_audio.mp3" type="audio/mp3">
+                    Your browser does not support the audio element.
+                </audio>
+                
+                <div class="custom-controls">
+                    <button id="play-pause-button">▶️ Play / ⏸️ Pause</button>
+                    <p id="player-status">Status: Paused</p>
+                    <p>Track: Chaos Theory (4:15)</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="tour">
+            <h2>Upcoming Tour Dates (India & Beyond)</h2>
+            <table class="tour-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>City</th>
+                        <th>Venue</th>
+                        <th>Tickets</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>20 Jan 2026</td>
+                        <td>**New Delhi**</td>
+                        <td>The Rock Arena</td>
+                        <td><a href="#" class="ticket-link">Book Now (₹ 800)</a></td>
+                    </tr>
+                    <tr>
+                        <td>15 Feb 2026</td>
+                        <td>Mumbai</td>
+                        <td>Gateway Concert Hall</td>
+                        <td><a href="#" class="ticket-link">Book Now (₹ 1,200)</a></td>
+                    </tr>
+                    <tr>
+                        <td>05 Mar 2026</td>
+                        <td>Bangalore</td>
+                        <td>Electronic City Stage</td>
+                        <td><a href="#" class="ticket-link">Book Now (₹ 950)</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="gallery">
+            <h2>Photo & Video Gallery</h2>
+            <div class="gallery-grid">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSBgVjyZScUjLAYvo-abWNIu2UZpeX6fYcCA&s" width="500" alt="Band performing live on stage" data-type="photo">
+                <img src="https://pbs.twimg.com/media/Ed9Qfe0XsAE9wGS.png" width="500" alt="Close-up of the lead guitarist" data-type="photo">
+                
+                <a href="https://youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="video-thumbnail">
+                    <img src="https://rollingstoneindia.com/wp-content/uploads/2025/05/Bloodywood-Live-in-Amsterdam-in-2025.jpg" width="500" alt="Music Video Still" data-type="video">
+                    <span class="video-overlay">▶️ Watch Video</span>
+                </a>
+                
+                <img src="https://cdn.mos.cms.futurecdn.net/DgwTSbuoqM9SY6kYjJ4rV3.jpg" width="500" alt="Band posing backstage" data-type="photo">
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="merch">
+            <h2>Official Merchandise Store</h2>
+            <div class="merch-items">
+                
+                <div class="merch-card">
+                    <img src="https://store.fearlessrecords.com/cdn/shop/files/NuDelhi-Cover.png?v=1738095997&width=1800" width="500" alt="Bloodywood Band T-Shirt">
+                    <h4>Band Logo T-Shirt</h4>
+                    <p class="merch-price">₹ 799</p>
+                    <button class="add-to-cart-button">Add to Cart</button>
+                </div>
+
+                <div class="merch-card">
+                    <img src="https://store.fearlessrecords.com/cdn/shop/files/Bloodywood_NuDelhi_LPMock_RedSmoke.png?v=1738095632&width=1800" width="500" alt="Echoes of the City Album Vinyl">
+                    <h4>"Echoes of the City" vinyl</h4>
+                    <p class="merch-price">₹ 499</p>
+                    <button class="add-to-cart-button">Add to Cart</button>
+                </div>
+            </div>
+            <p id="cart-message" class="feedback-message"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rhythm Ragers. All Rights Reserved.</p>
+        <p>Contact: management@rhythmragers.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
